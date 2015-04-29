@@ -10,7 +10,7 @@
 
 ## Stats
 
-![Failed jobs](https://github.com/hrchu/jesque-web/blob/wiki/image/jesque-web-003.png)
+![Failed jobs](https://github.com/hrchu/jesque-web/blob/wiki/image/jesque-web-002.png)
 
 ## Failed jobs
 
